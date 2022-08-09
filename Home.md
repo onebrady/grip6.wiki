@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[``<!DOCTYPE html>
 <html>
 <head>
 <script src="https://cdn.tiny.cloud/1/3tg6t58ksek73bv5fo5u82feh5lca9vk5loovest9uhjvu24/tinymce/5-stable/tinymce.min.js"></script>
@@ -37,3 +37,4 @@ a {color:blue;}
 </body>
 </html>
 
+](https://github.com/onebrady/grip6.wiki.git)
